@@ -1,0 +1,18 @@
+{
+  "name": "compact-set-serializer",
+  "version": "1.0.0",
+  "description": "Тестовое задание: компактная сериализация множеств целых чисел 1..300",
+  "main": "src/setSerializer.js",
+  "scripts": {
+    "test": "node tests/run.js",
+    "report": "node scripts/report.js"
+  },
+  "keywords": [
+    "сериализация",
+    "сжатие",
+    "javascript",
+    "тестовое-задание"
+  ],
+  "author": "",
+  "license": "MIT"
+}
